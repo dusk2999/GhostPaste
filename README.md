@@ -39,3 +39,7 @@ dotnet publish -c Release -r win-x64 -p:PublishSingleFile=true --self-contained 
 4. 调整下方的滑块，选择合适的输入速度（靠左侧为极速，靠右侧为模拟真人敲击的慢速）。
 5. 点击 **发送** 按钮，系统会自动切回目标窗口并开始模拟键盘敲字。
 6. 如果中途想要取消发送，可以随时按下键盘的 `Esc` 键中断。
+
+## 开源协议
+
+本项目采用 [GNU Affero General Public License v3.0 only](LICENSE)（`AGPL-3.0-only`）。
